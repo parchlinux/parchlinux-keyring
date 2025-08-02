@@ -1,6 +1,6 @@
 pkgname=parchlinux-keyring
 pkgver=2025
-pkgrel=3
+pkgrel=8
 pkgdesc='ParchLinux keyring'
 arch=('any')
 url='https://ParchLinux.com/'
